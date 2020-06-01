@@ -1,5 +1,3 @@
-# Removing historical data
-
 User can clear historical data collected by Exposure Notification Framework and the app.
 
 Steps:

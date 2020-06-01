@@ -1,5 +1,3 @@
-# Downloading Diagnosis Keys
-
 A regularly scheduled job is triggered to download files with batch of Temporary Exposure Keys (**TEK**) of positively diagnosed, called Diagnosis Keys files. Each of the batch file has unique timestamp. The timestamp that identifying when a certain Diagnosis Keys file was created is used to select only not yet analyzed files for download.
 
 Steps:

@@ -1,5 +1,3 @@
-# Controlling Exposure Notification
-
 Enables users to start and stop broadcasting and scanning, indicate if exposure notifications are running.
 
 - Start the Exposure Notification Framework broadcasting and scanning process.

@@ -1,5 +1,3 @@
-# Reporting Risk Level
-
 Pass the highest risk level of user's exposure from last 14 days detected by Exposure Notification Framework to PWA.
 
 Steps:

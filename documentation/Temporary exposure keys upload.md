@@ -1,5 +1,3 @@
-# Temporary Exposure Keys Upload
-
 Once the user is diagnosed with Covid-19 they can share their Temporary Exposure Keys(**TEK**) to inform others, with whom they had contact with, about potential exposition to virus.
 
 Steps:
