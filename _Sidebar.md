@@ -1,3 +1,13 @@
+Android Documentation v4
+- [Controlling exposure notification]()
+- [Receiving exposures documentation]()
+- [JavaScript bridge documentation]()
+- [Providing diagnosis keys]()
+- [Downloading diagnosis keys]()
+- [Removing historical data]()
+- [Reporting risk level]()
+- [Temporary exposure keys upload]()
+
 About ProteGo
 - [Introduction](https://github.com/ProteGO-Safe/android/wiki/Introduction)
 - [SARS-CoV-2 infection risk groups](https://github.com/ProteGO-Safe/android/wiki/SARS-CoV-2-infection-risk-groups)
