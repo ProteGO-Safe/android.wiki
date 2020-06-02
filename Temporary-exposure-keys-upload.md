@@ -29,4 +29,4 @@ Steps:
   
 
 
-![Figure 1: Interaction of the mobile application with the backend server and Exposure Notification Framework during upload.](/images/TemporaryExposureKeysUploadDiagram.png "Figure 1: Interaction of the mobile application with the backend server and Exposure Notification Framework during upload.")
+![Figure 1: Interaction of the mobile application with the backend server and Exposure Notification Framework during upload.](/ProteGO-Safe/android/blob/release/4.1.0-rc.1/doc/images/TemporaryExposureKeysUploadDiagram.png "Figure 1: Interaction of the mobile application with the backend server and Exposure Notification Framework during upload.")
