@@ -17,4 +17,4 @@ Steps:
     - Repository implementation: [DiagnosisKeyRepositoryImpl.setLatestProcessedDiagnosisKeyTimestamp(timestamp: Long)](/ProteGO-Safe/android/tree/release/4.1.0-rc.1/data/src/main/java/pl/gov/mc/protegosafe/data/repository/DiagnosisKeyRepositoryImpl.kt)
   - All sent to analysis Diagnosis Key files are deleted from device internal storage
     - Worker function: [ProvideDiagnosisKeyWorker.finalizeDiagnosisKeyProviding(diagnosisKeyFiles: List<File>)](/ProteGO-Safe/android/tree/release/4.1.0-rc.1/device/src/main/java/pl/gov/mc/protegosafe/scheduler/ProvideDiagnosisKeyWorker.kt)
-  - Diagnosis keys analysis will be performed by [Exposure Notification API](https://www.google.com/covid19/exposurenotifications/), after which application will [receive](ReceivingExposuresInformation.md) a broadcast message in case any exposure is detected
+  - Diagnosis keys analysis will be performed by [Exposure Notification API](https://www.google.com/covid19/exposurenotifications/), after which application will [receive](Receiving%20exposures%20documentation) a broadcast message in case any exposure is detected
