@@ -18,4 +18,4 @@ Steps:
   - Repository function: [ExposureRepository.upsert(exposure: ExposureItem)](/ProteGO-Safe/android/tree/release/4.1.0-rc.1/domain/src/main/java/pl/gov/mc/protegosafe/domain/repository/ExposureRepository.kt)
   - Repository implementation: [ExposureRepositoryImpl.upsert(exposure: ExposureItem)](/ProteGO-Safe/android/tree/release/4.1.0-rc.1/data/src/main/java/pl/gov/mc/protegosafe/data/repository/ExposureRepositoryImpl.kt)
 
-![Figure 1: Interaction of the mobile application with Exposure Notification Framework when receiving exposures information.](images/ReceivingExposuresInformationDiagram.png "Figure 1: Interaction of the mobile application with Exposure Notification Framework when receiving exposures information.") 
+![Figure 1: Interaction of the mobile application with Exposure Notification Framework when receiving exposures information.](/ProteGO-Safe/android/blob/release/4.1.0-rc.1/doc/images/ReceivingExposuresInformationDiagram.png "Figure 1: Interaction of the mobile application with Exposure Notification Framework when receiving exposures information.") 
