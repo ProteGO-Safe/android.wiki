@@ -19,6 +19,6 @@ We require Digitally Signed Personal Agreement for Contributors collaborating on
     * Sending completed and signed license disclaimer form to [protego@mc.gov.pl](mailto:protego@mc.gov.pl) with:
         * Title: `Oświadczenie GitHub`
         * Note: Ministry of Digitalization will become your administrator of personal data submitted during process (Szczegóły przetwarzania danych przez każdą z jednostek znajdują się w ich politykach przetwarzania danych osobowych.)
-4. After sending completed and signed license disclaimer form You will be added to [CONTRIBUTORS.md](Contributors) file on the first merged Pull Request.
-5. Then since We accept Pull Requests from new contributors only if they've already sent their completed and signed license disclaimer form thus are present on this list [CONTRIBUTORS.md](Contributors) we should process Your future requests much, much faster. Thank You.
+4. After sending completed and signed license disclaimer form You will be added to [CONTRIBUTORS](Contributors) file on the first merged Pull Request.
+5. Then since We accept Pull Requests from new contributors only if they've already sent their completed and signed license disclaimer form thus are present on this list [CONTRIBUTORS](Contributors) we should process Your future requests much, much faster. Thank You.
 6. Last and at least we'd like You to know We're very sorry as We also wish there was a simpler way to do all this and promise to look for it in the future.
