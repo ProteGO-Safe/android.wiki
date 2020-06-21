@@ -10,4 +10,4 @@ Description of the Application versions can be found below:
 
 - [Version 2.0 functionalities scope](https://github.com/ProteGO-Safe/android/wiki/%5Bdone%5D-Version-2.0-functionalities-scope)
 - [Version 3.0 functionalities scope](https://github.com/ProteGO-Safe/android/wiki/%5Bdone%5D-Version-3.0-functionalities-scope)
-- [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/android/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
+- [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/android/wiki/%5Bdone%5D-Version-4.0-functionalities-scope)

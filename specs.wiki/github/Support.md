@@ -9,7 +9,7 @@ New GitHub issues may be automatically closed/deleted if not related or not comp
 
 ## New Issue templates:
 
-If you would like to provide a new Issue template please create a [Pull Request](How%20to%20contribute.md) relating to at least one Issue.  
+If you would like to provide a new Issue template please create a [Pull Request](How%20to%20contribute) relating to at least one Issue.  
 
 ## Community support
 **Please do not use GitHub Issues for generic support questions or unreleated discussions. Instead please use Stack Overflow:**  
