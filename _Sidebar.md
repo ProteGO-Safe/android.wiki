@@ -1,4 +1,5 @@
 Android Documentation
+- [README](https://github.com/ProteGO-Safe/android/blob/master/README.md)
 - [Controlling exposure notification](https://github.com/ProteGO-Safe/android/wiki/Controlling-exposure-notification)
 - [Receiving exposures documentation](https://github.com/ProteGO-Safe/android/wiki/Receiving-exposures-documentation)
 - [JavaScript bridge documentation](https://github.com/ProteGO-Safe/android/wiki/JavaScript-bridge-documentation)
